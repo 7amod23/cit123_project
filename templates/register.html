@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Register - Hospital Appointment System{% endblock %}
+
+{% block content %}
+<div class="auth-page">
+    <div class="auth-card">
+        <div class="auth-header">
+            <span class="auth-icon">+</span>
+            <h1>Patient Registration</h1>
+            <p>Create your account to book appointments</p>
+        </div>
+
+        <form class="auth-form" method="POST" action="{{ url_for('register') }}">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" value="{{ name|default('') }}" placeholder="Enter your full name" required minlength="2">
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" name="phone" value="{{ phone|default('') }}" placeholder="e.g. +971 50 123 4560" required>
+            </div>
+            <div class="form-group">
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender" required>
+                    <option value="" disabled {% if not gender %}selected{% endif %}>Select gender</option>
+                    <option value="Male" {% if gender == 'Male' %}selected{% endif %}>Male</option>
+                    <option value="Female" {% if gender == 'Female' %}selected{% endif %}>Female</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Register</button>
+            <p class="auth-footer">Already registered? <a href="{{ url_for('login') }}">Sign in here</a></p>
+        </form>
+    </div>
+</div>
+{% endblock %}

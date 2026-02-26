@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Hospital Appointment System{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="{{ url_for('index') }}" class="nav-brand">
+                <span class="nav-icon">+</span> HospitalSys
+            </a>
+            <div class="nav-links">
+                {% if session.get('role') == 'admin' %}
+                    <a href="{{ url_for('admin_dashboard') }}" class="nav-link {% if request.endpoint == 'admin_dashboard' %}active{% endif %}">Dashboard</a>
+                    <a href="{{ url_for('admin_doctors') }}" class="nav-link {% if request.endpoint in ('admin_doctors', 'admin_add_doctor') %}active{% endif %}">Doctors</a>
+                    <a href="{{ url_for('admin_appointments') }}" class="nav-link {% if request.endpoint == 'admin_appointments' %}active{% endif %}">Appointments</a>
+                    <a href="{{ url_for('admin_patients') }}" class="nav-link {% if request.endpoint == 'admin_patients' %}active{% endif %}">Patients</a>
+                {% elif session.get('role') == 'patient' %}
+                    <a href="{{ url_for('patient_dashboard') }}" class="nav-link {% if request.endpoint == 'patient_dashboard' %}active{% endif %}">My Appointments</a>
+                    <a href="{{ url_for('patient_book') }}" class="nav-link {% if request.endpoint == 'patient_book' %}active{% endif %}">Book Appointment</a>
+                {% endif %}
+                {% if session.get('role') %}
+                    <span class="nav-user">{{ session.get('user_name', '') }}</span>
+                    <a href="{{ url_for('logout') }}" class="nav-link nav-logout">Logout</a>
+                {% endif %}
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <div class="alert alert-{{ category }}">
+                            {{ message }}
+                            <button class="alert-close" onclick="this.parentElement.remove()">&times;</button>
+                        </div>
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+
+            {% block content %}{% endblock %}
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Hospital Appointment System &mdash; CIT123 Project</p>
+        </div>
+    </footer>
+</body>
+</html>

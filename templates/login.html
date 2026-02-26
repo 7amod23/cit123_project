@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Login - Hospital Appointment System{% endblock %}
+
+{% block content %}
+<div class="auth-page">
+    <div class="auth-card">
+        <div class="auth-header">
+            <span class="auth-icon">+</span>
+            <h1>Hospital Appointment System</h1>
+            <p>Sign in to manage appointments</p>
+        </div>
+
+        <div class="tab-group">
+            <button class="tab-btn active" onclick="switchTab('admin')">Admin Login</button>
+            <button class="tab-btn" onclick="switchTab('patient')">Patient Login</button>
+        </div>
+
+        <!-- Admin Login Form -->
+        <form id="admin-form" class="auth-form" method="POST" action="{{ url_for('login') }}">
+            <input type="hidden" name="role" value="admin">
+            <div class="form-group">
+                <label for="admin-username">Username</label>
+                <input type="text" id="admin-username" name="username" placeholder="Enter admin username" required>
+            </div>
+            <div class="form-group">
+                <label for="admin-password">Password</label>
+                <input type="password" id="admin-password" name="password" placeholder="Enter password" required>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Sign In as Admin</button>
+        </form>
+
+        <!-- Patient Login Form -->
+        <form id="patient-form" class="auth-form" method="POST" action="{{ url_for('login') }}" style="display:none;">
+            <input type="hidden" name="role" value="patient">
+            <div class="form-group">
+                <label for="patient-id">Patient ID</label>
+                <input type="number" id="patient-id" name="patient_id" placeholder="e.g. 100" required>
+            </div>
+            <div class="form-group">
+                <label for="patient-phone">Phone Number</label>
+                <input type="text" id="patient-phone" name="phone" placeholder="e.g. +971 50 123 4560" required>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Sign In as Patient</button>
+            <p class="auth-footer">New patient? <a href="{{ url_for('register') }}">Register here</a></p>
+        </form>
+    </div>
+</div>
+
+<script>
+function switchTab(tab) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('admin-form').style.display = tab === 'admin' ? 'block' : 'none';
+    document.getElementById('patient-form').style.display = tab === 'patient' ? 'block' : 'none';
+    event.target.classList.add('active');
+}
+</script>
+{% endblock %}
