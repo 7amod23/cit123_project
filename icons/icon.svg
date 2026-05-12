@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D8456E"/>
+      <stop offset="100%" stop-color="#A6294F"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" ry="112" fill="url(#bg)"/>
+  <g fill="#ffffff" transform="translate(256 256) rotate(-30) translate(-256 -256)">
+    <path d="M256 96
+             L300 226
+             L432 256
+             L300 286
+             L256 416
+             L212 286
+             L80 256
+             L212 226 Z"
+          fill="#ffffff" opacity="0.18"/>
+    <path d="M156 296
+             L226 226
+             L226 156
+             C226 140 240 130 256 130
+             C272 130 286 140 286 156
+             L286 226
+             L356 296
+             L356 316
+             L286 296
+             L286 356
+             L316 376
+             L316 396
+             L256 376
+             L196 396
+             L196 376
+             L226 356
+             L226 296
+             L156 316 Z"
+          fill="#ffffff"/>
+  </g>
+</svg>

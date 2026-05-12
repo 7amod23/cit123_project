@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#C8385F">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Splitwise">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/icon-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Splitwise</title>
+</head>
+<body>
+  <div id="app"></div>
+
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Primary">
+    <a href="#/groups" class="nav-item" data-nav="groups">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-3.33 0-8 1.67-8 5v2h16v-2c0-3.33-4.67-5-8-5Zm9.5-2a3.5 3.5 0 1 0-3.5-3.5 3.5 3.5 0 0 0 3.5 3.5Zm.5 2c-.41 0-.85.04-1.31.1A6.21 6.21 0 0 1 20 18v2h4v-2c0-2.97-4.03-5-5-5Z"/></svg>
+      <span>Groups</span>
+    </a>
+    <a href="#/activity" class="nav-item" data-nav="activity">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13h4l3-9 4 18 3-9h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Activity</span>
+    </a>
+    <a href="#/account" class="nav-item" data-nav="account">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2a10 10 0 0 1 8.66 14.95L12 12V2Z"/></svg>
+      <span>Account</span>
+    </a>
+  </nav>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
