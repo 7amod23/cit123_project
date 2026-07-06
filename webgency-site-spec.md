@@ -1,511 +1,495 @@
-# Webgency Invitations — Full Site Specification
+# Webgency Wedding Invitation — Full Site Specification & Rebuild Prompt
 
-> **Purpose:** Complete specification to rebuild the Webgency digital wedding invitation service website from scratch.
-> **Original URL:** https://webgency.tilda.ws / https://webgencyinvitations.com
-> **Platform:** Originally built on Tilda Publishing
-> **Company:** Webgency Invitations OÜ (Estonia, reg. code 17475003)
+> **Source:** https://webgency.tilda.ws
+> **Platform:** Tilda Publishing
+> **Type:** Interactive digital wedding invitation (single-page, mobile-first)
+> **Example:** "Siham & Nicholas" — Moroccan/Islamic luxury theme, French language
+> **Video analyzed:** Screen recording walkthrough of full invitation
 
 ---
 
 ## Table of Contents
 
-1. [Brand Identity](#1-brand-identity)
-2. [Site Architecture & Pages](#2-site-architecture--pages)
-3. [Homepage — Section-by-Section](#3-homepage--section-by-section)
-4. [Pricing Page](#4-pricing-page)
-5. [Order Page](#5-order-page)
-6. [Template Showcase Pages](#6-template-showcase-pages)
-7. [Legal Pages](#7-legal-pages)
-8. [Design System](#8-design-system)
-9. [Interactive Features Catalog](#9-interactive-features-catalog)
-10. [Content & Copywriting](#10-content--copywriting)
-11. [Technical Requirements](#11-technical-requirements)
-12. [SEO & Social](#12-seo--social)
+1. [Overall Design Concept](#1-overall-design-concept)
+2. [Section-by-Section Breakdown](#2-section-by-section-breakdown)
+3. [Design System](#3-design-system)
+4. [Animations & Interactions](#4-animations--interactions)
+5. [Technical Implementation](#5-technical-implementation)
+6. [Full Rebuild Prompt](#6-full-rebuild-prompt)
 
 ---
 
-## 1. Brand Identity
+## 1. Overall Design Concept
 
-### Brand Name
-- **Primary:** Webgency Invitations
-- **Short:** Webgency
+### Theme
+- **Moroccan / Islamic luxury wedding** aesthetic
+- Blush pink, rose gold, champagne, and warm gold color palette
+- Islamic calligraphy and Moroccan architectural elements (arches, geometric patterns)
+- Crystal chandeliers and draped curtains for opulence
+- Paper/parchment textures throughout
+- Elegant script typography combined with Arabic calligraphy
 
-### Brand Voice
-- Elegant, warm, personal
-- Modern yet romantic
-- Luxury positioning at accessible price point
-- Signature branding element: white heart emoji (🤍) used across all channels
+### Layout
+- **Single-page scrolling invitation** (no navigation bar)
+- **Mobile-first** design — optimized for portrait phone viewing
+- Full-viewport-height sections that scroll vertically
+- Decorative flourish dividers between each section
+- Floating music player button (bottom-right corner, persistent)
 
-### Tagline / Value Proposition
-- "Premium Digital Invitations"
-- "Invite guests to your wedding with a personalized website made for you and your loved one"
-- "Digital invitations that are as one-of-a-kind as your celebration"
-
-### Social Accounts
-- **Instagram:** @webgency_invitations
-- **TikTok:** @webgency_invitations
-
----
-
-## 2. Site Architecture & Pages
-
-```
-/ (Homepage - main landing page)
-├── /price (Pricing page)
-├── /order (Order / Get Your Digital Invitation)
-├── /termsconditions (Terms & Conditions)
-├── /privacy (Privacy Policy)
-├── /priceold (Legacy pricing page — can be excluded)
-│
-├── Template Demo Pages (subpages):
-│   ├── / (Template 1 — default demo)
-│   ├── /karishmanaveed (Client example: Karishma & Naveed)
-│   ├── /williamgrantivvanessagrant (Client example: Lisa & Billy)
-│   └── ... (additional client invitation pages)
-```
+### Language
+- French primary content
+- Arabic calligraphy for Islamic elements (Bismillah)
+- Bilingual capable (Arabic formal invitation + French details)
 
 ---
 
-## 3. Homepage — Section-by-Section
+## 2. Section-by-Section Breakdown
 
-### 3.1 Navigation Bar
-- **Style:** Sticky/fixed top navigation, transparent background that becomes solid on scroll
-- **Logo:** "Webgency" or "Webgency Invitations" (left-aligned)
-- **Nav Items:**
-  - Templates / Examples
-  - Features
-  - How It Works
-  - Pricing
-  - FAQ
-  - Order / Get Started (CTA button, highlighted)
-- **Behavior:** Smooth scroll to sections on click
+### Section 1: Envelope Cover (Landing Screen)
+**Purpose:** First impression — an interactive sealed envelope the guest "opens"
 
----
+- **Background:** Soft pink/blush parchment paper texture, full-screen
+- **Visual center:** A realistic pink/cream paper envelope with visible fold lines and edges
+- **Wax seal:** Large gold wax seal centered on envelope flap, featuring Arabic calligraphy "Bismillah ar-Rahman ar-Rahim" in ornate circular design
+- **Text below seal:** "Appuyez pour ouvrir" (Tap to open) — elegant script font, dark brown/charcoal color
+- **Decorative element:** Small ornamental flourish below the text (butterfly/floral motif)
+- **Interaction:** Tapping the seal/envelope triggers an opening animation
 
-### 3.2 Hero Section
-- **Layout:** Full-viewport height, centered content
-- **Background:** Elegant image or video of a wedding invitation on a phone/device mockup, or a romantic lifestyle photo with overlay
-- **Headline:** "Premium Digital Invitations"
-- **Subheadline:** "Beautiful, personalized website invitations for weddings, birthdays, and celebrations. Send to 10 or 10,000 guests — one link, one price."
-- **CTA Button:** "Get Your Invitation" → links to /order
-- **Secondary CTA:** "See Examples" → scrolls to templates section
-- **Optional:** Subtle scroll-down indicator animation
+**Visual specs:**
+- Envelope color: Light pink/cream (#F5E6E0 to #F0D5CE)
+- Wax seal: Warm gold/champagne (#C9A96E to #D4A574)
+- Text color: Dark brown (#3D2B1F)
+- Font: Elegant calligraphic script
 
 ---
 
-### 3.3 What Are Digital Invitations? (Intro/About Section)
-- **Layout:** Text-left, image/mockup-right (or centered text block)
-- **Headline:** "What Are Digital Wedding Invitations?"
-- **Body Text:**
-  - A modern alternative or complement to traditional paper invitations
-  - More than just wedding details — they let you collect guest responses, show interactive maps, play meaningful songs, share your love story, display a countdown, and much more
-  - Every invitation is personally made for each couple
-  - Available in any language, anywhere in the world
-- **Visual:** Phone mockup showing an invitation example, or animated scroll preview
+### Section 2: Envelope Opening Animation
+**Purpose:** Theatrical reveal transition
+
+- The envelope flap animates upward/open
+- The wax seal lifts away
+- Content slides up from behind the envelope
+- The pink paper background continues seamlessly
+- Transition reveals the main hero section beneath
 
 ---
 
-### 3.4 Features / What's Included Section
-- **Layout:** Grid of feature cards (2-3 columns) with icons
-- **Headline:** "Everything You Need in One Link"
-- **Feature Cards:**
+### Section 3: Hero / Title Card
+**Purpose:** Grand reveal of the couple's names and wedding date
 
-| Icon | Feature | Description |
-|------|---------|-------------|
-| 📅 | Date & Location | Event details with date, time, and venue information |
-| ⏰ | Countdown Timer | Live countdown to the wedding day |
-| 📝 | Smart RSVP | Collect guest responses, food/drink preferences, attendance — all organized automatically in a Google Sheet |
-| 🗺️ | Interactive Map | Ensure guests find the right venue with embedded maps |
-| 🎵 | Music Player | Play a meaningful song to set the wedding atmosphere |
-| 📸 | Photo Gallery | Showcase engagement photos or couple's story |
-| 💑 | Love Story | Share your journey as a couple |
-| 👗 | Dress Code | Visual dress code guide for guests |
-| 🏨 | Hotel & Transport | Accommodation and travel information for guests |
-| 🎬 | Video | Embed proposal videos or couple highlights |
-| 📊 | Event Timeline | Full schedule (ceremony, cocktails, dinner, party, etc.) |
-| ✨ | Custom Animations | Moving animations tailored to your theme |
+- **Top corners:** Gold Islamic geometric lattice/arabesque pattern ornaments (left and right)
+- **Background illustration:** Moroccan palace scene with:
+  - Luxurious gold/champagne draped curtains framing the sides
+  - Swag curtain valances with tassels at the top
+  - Large crystal chandelier hanging center
+  - Palm trees and Moroccan palace/riad architecture below
+  - Warm blush/pink sky gradient
+- **Couple names:** "Siham & Nicholas" — large elegant script/calligraphic font, dark brown color, centered
+  - "Siham" on first line
+  - "&" smaller, centered
+  - "Nicholas" on second line
+- **Date text below names:** "30 Mai 2026" — serif font, slightly smaller
+- **Time:** "a partir de 16h" — lighter weight, below date
+- **Overall feel:** Like looking through ornate curtains into a Moroccan palace
 
----
-
-### 3.5 Template Showcase / Gallery Section
-- **Layout:** Horizontal scrolling carousel or grid of template previews
-- **Headline:** "Choose Your Style"
-- **Subheadline:** "5 beautiful templates customized with your colors, photos, and text"
-- **Templates displayed as phone mockup previews:**
-  - Template 1 — (Classic/Elegant style)
-  - Template 2 — (Modern/Minimalist style)
-  - Template 3 — (Romantic/Floral style)
-  - Template 4 — (Bold/Contemporary style)
-  - Template 5 — (Soft/Pastel style)
-- **Each template card:**
-  - Phone mockup screenshot
-  - Template name
-  - "Preview" button → opens live demo link
-- **Note at bottom:** "Or get a completely custom design created from scratch"
+**Visual specs:**
+- Curtain color: Warm gold/champagne (#D4A574 to #C9A87C) with sparkle/glitter texture
+- Chandelier: Crystal/gold tones with detailed illustration
+- Palace: Warm beige/sandstone (#E8D5C0) with Moroccan arched doorways
+- Palm trees: Muted green/gold
+- Sky gradient: Soft pink to warm peach (#F5D5D5 to #F0C5B5)
 
 ---
 
-### 3.6 How It Works Section
-- **Layout:** 3-step horizontal process with numbered circles and connecting lines
-- **Headline:** "From Idea to Invitation in 3 Easy Steps"
+### Section 4: Moroccan Arch Transition
+**Purpose:** Visual bridge between hero and formal invitation
 
-| Step | Title | Description |
-|------|-------|-------------|
-| 1 | Choose & Pay | Select your preferred design and features. Place your order in just a few clicks with secure payment. |
-| 2 | Share Event Details | We send you a short questionnaire — add your event details, photos, and design preferences. Takes under 10 minutes. |
-| 3 | Get Your Invitation | Receive the first version to review. We refine everything until it's perfect. Share via message, email, WhatsApp, or QR code. |
-
----
-
-### 3.7 Why Digital vs Paper? (Comparison Section)
-- **Layout:** Side-by-side comparison or info cards
-- **Headline:** "Why Go Digital?"
-- **Key Points:**
-  - Paper invitations for 50 guests: €150–€400 | Digital: starts at €65 for unlimited guests
-  - No per-guest pricing, no extra fees, one-time payment
-  - Share instantly via social media, email, WhatsApp, text, or QR code
-  - No app, no download, no account needed — just a web link
-  - Track RSVPs in real time
-  - Eco-friendly — no paper waste
-  - Last-minute changes? No problem — update anytime
+- **Shape:** Islamic/Moroccan pointed arch (ogee arch) outline
+- Drawn with thin gold/brown line art
+- The arch frames the transition to the formal invitation section
+- Background continues soft pink gradient
+- Creates depth and cultural authenticity
 
 ---
 
-### 3.8 Testimonials Section
-- **Layout:** Auto-sliding carousel or card grid
-- **Headline:** "What Our Couples Say"
-- **Testimonial cards include:**
-  - Quote text
-  - Couple name
-  - Event type / date
-  - Star rating (optional)
-- **Example testimonial themes:**
-  - "Modern alternative to paper invitations, very beautiful, with important information and musical accompaniment"
-  - Praise for personalization and support quality
-  - Ease of sharing and guest experience
+### Section 5: Formal Arabic Invitation
+**Purpose:** Traditional formal wedding invitation text in Arabic
+
+- **Frame:** Decorative rectangular border with Moroccan arch (pointed/ogee) at the top, thin gold/brown lines
+- **Top of frame:** Arabic calligraphy "Bismillah ar-Rahman ar-Rahim" — ornate calligraphic style
+- **Decorative divider:** Small ornamental flourish below Bismillah
+- **Body text (Arabic, right-to-left):**
+  - Parents' names and formal invitation language
+  - Traditional Arabic wedding invitation wording
+  - Invitation to attend the wedding celebration
+  - Bride and groom names mentioned formally
+- **Date in Arabic:** Saturday 30 May 2026
+- **Time in Arabic:** At 4 PM
+- **Venue label:** Arabic text for "at the hall of"
+- **Venue name:** "Himmi Palace" — elegant Latin script, centered
+- **Bottom flourish:** Small decorative ornament
+
+**Visual specs:**
+- Background: Continues soft pink (#F8E0DA)
+- Text color: Dark brown/charcoal (#3D2B1F)
+- Arabic font: Traditional Naskh or Thuluth calligraphic style
+- Frame border: Thin lines, warm brown (#8B7355)
+- Ornamental dividers: Matching brown with floral/geometric motifs
 
 ---
 
-### 3.9 Pricing Preview Section
-- **Layout:** 2 pricing cards side by side
-- **Headline:** "Simple, Transparent Pricing"
+### Section 6: Countdown Timer
+**Purpose:** Build anticipation with a live countdown to the wedding
 
-| Plan | Price | Description |
-|------|-------|-------------|
-| Template Design | €65 | Choose from 5 beautiful pre-made styles. Customized with your colors, photos, and text. Includes all essentials. |
-| Unique Custom Design | €135 | A brand-new design created from scratch, exclusively for you. Completely unique and tailored to your vision. |
+- **Heading:** "La Celebration Commence" — elegant script font, centered
+- **Decorative divider:** Ornamental flourish line below heading
+- **Timer display:** Four large number groups in a horizontal row:
+  - `180 : 08 : 46 : 25`
+  - Labels below each: "Days" / "Hours" / "Minutes" / "Seconds"
+- **Typography:** Large bold serif numbers, colon separators
+- **Spacing:** Generous whitespace above and below
 
-- **Shared benefits listed below both cards:**
-  - Unlimited guests — one link for everyone
-  - Unlimited revisions included
-  - One-time payment, no hidden fees
-  - Standard delivery: 4–7 days
-  - Express option: under 24–48 hours
-- **CTA Button:** "See Full Pricing" → /price or "Order Now" → /order
-
----
-
-### 3.10 FAQ Section
-- **Layout:** Accordion/collapsible items
-- **Headline:** "Frequently Asked Questions"
-- **FAQ Items:**
-
-1. **How much does a digital invitation cost?**
-   Template Design starts at €65, Custom Design at €135. One price for unlimited guests.
-
-2. **How long does it take?**
-   Standard delivery is 4–7 days. Express option available for under 24–48 hours.
-
-3. **Can I make changes after I receive it?**
-   Yes — unlimited revisions are included. Adjustments are made within 1–2 days.
-
-4. **How do guests access the invitation?**
-   It's a simple web link — no app, download, or account needed. Share via WhatsApp, email, text, social media, or QR code.
-
-5. **How does RSVP work?**
-   All responses are automatically collected and organized in a Google Sheet. You get access as soon as the invitation is ready.
-
-6. **Can I add custom features?**
-   Yes — custom animations, proposal videos, favorite songs, couple illustrations, pet photos, and more.
-
-7. **What languages are supported?**
-   Invitations can be created in any language, for events anywhere in the world.
-
-8. **Is it just for weddings?**
-   No — we create invitations for weddings, birthdays, corporate celebrations, and any event.
-
-9. **Do I need a designer?**
-   No — we handle everything. Just fill out a short questionnaire and we take care of the rest. Your personal designer is available from start to finish.
+**Visual specs:**
+- Number size: ~40-48px equivalent (large, bold)
+- Label size: ~12-14px, lighter weight
+- Color: Dark brown (#3D2B1F)
+- Separator colons: Same color, slightly smaller
+- Background: Soft pink continues
 
 ---
 
-### 3.11 CTA / Final Call to Action Section
-- **Layout:** Full-width section with background image or gradient
-- **Headline:** "Ready to Impress Your Guests?"
-- **Subheadline:** "Get your personalized digital invitation today"
-- **CTA Button:** "Get Started" → /order
-- **Secondary:** "Contact Us" → WhatsApp or Instagram DM link
+### Section 7: Lieu (Venue / Location)
+**Purpose:** Show where the wedding takes place
+
+- **Heading:** "Lieu" — elegant script font, centered
+- **Decorative divider:** Ornamental flourish line below heading
+- **Location pin icon:** Warm brown/gold map pin icon, centered
+- **Venue name:** "Himmi Palace" — serif/script font, centered, prominent
+- **Address:** "Temara, Maroc" — smaller text below venue name
+- **Venue illustration:** Large detailed watercolor-style illustration of Himmi Palace:
+  - Moroccan palace architecture with grand arched entrance
+  - Palm trees flanking the building
+  - Garden pathway leading to entrance
+  - Warm evening lighting with lanterns
+  - Watercolor/soft painted style
+  - Full-width image
+
+**Visual specs:**
+- Pin icon color: Warm brown (#6B4C3B)
+- Venue name font: Script/serif, ~24px
+- Address font: Regular serif, ~14px
+- Illustration style: Watercolor, warm tones (gold, peach, green)
 
 ---
 
-### 3.12 Footer
-- **Layout:** Multi-column footer
-- **Columns:**
-  - **Brand:** Webgency Invitations logo, short tagline
-  - **Pages:** Home, Templates, Pricing, Order, FAQ
-  - **Legal:** Terms & Conditions, Privacy Policy
-  - **Contact / Social:** Instagram, TikTok icons with links
-- **Bottom bar:** "© 2024 Webgency Invitations OÜ. All rights reserved."
+### Section 8: RSVP Form — "Confirmez Votre Presence"
+**Purpose:** Collect guest attendance confirmations
+
+- **Heading:** "Confirmez Votre Presence" — elegant script font, centered
+- **Decorative divider:** Ornamental flourish line below heading
+- **Form fields:**
+
+  1. **Nom (Name)**
+     - Label: "Nom" — small text above input
+     - Input: Rectangular bordered text field
+     - Border: Thin dark brown/charcoal lines
+     - Background: Slightly lighter pink or white
+
+  2. **Nombre de personnes (Number of people)**
+     - Label: "Nombre de personnes"
+     - Input: Rectangular bordered text field (number input)
+
+  3. **Serez-vous present? (Will you be present?)**
+     - Label: "Serez-vous present?" — regular text
+     - Radio buttons (two options):
+       - "Oui, je serai present(e)" (Yes, I will be present)
+       - "Desole(e), je ne pourrai pas etre present(e)" (Sorry, I won't be able to attend)
+
+  4. **Submit button:**
+     - Text: "SOUMETTRE" — uppercase, white/cream text
+     - Background: Dark olive/brown (#4A4A3A or #3D3D2D)
+     - Shape: Rectangular with slight border-radius
+     - Width: ~60% of container
+     - Centered
+
+**Visual specs:**
+- Form background: Soft pink, same as page
+- Input borders: 1-2px solid dark brown (#3D2B1F)
+- Input background: Slightly transparent white or matching pink
+- Input padding: ~12-16px
+- Radio button style: Circle outlines, filled when selected
+- Button color: Dark olive/army green-brown (#4A4A3A)
+- Button text: Cream/white, uppercase, tracking/letter-spacing
 
 ---
 
-## 4. Pricing Page (/price)
+### Section 9: Google Maps — "Itineraire Google Maps"
+**Purpose:** Help guests navigate to the venue
 
-### Full Pricing Breakdown
-
-**Template Design — €65**
-- Choose from 5 pre-made template styles
-- Personalized with your colors, photos, and text
-- All essentials included (date, location, timeline, RSVP, event details)
-- Add optional features (interactive map, countdown, music, video, dress code, hotel info, etc.)
-- Unlimited guests
-- Unlimited revisions
-- Standard delivery: 4–7 days
-
-**Unique Custom Design — €135**
-- Completely new design created from scratch
-- Exclusively designed for you
-- Tailored to your vision, style, and wedding theme
-- All features available
-- Unlimited guests
-- Unlimited revisions
-- Standard delivery: 4–7 days
-
-**Express Delivery Add-on**
-- Under 24–48 hours (price TBD or included in consultation)
-
-**Key Selling Points (displayed prominently):**
-- Send to 10 or 10,000 guests — same price
-- One link, no per-guest pricing
-- No extra fees, one-time payment
-- No app, no download, no account needed
+- **Heading:** "Itineraire Google Maps" — elegant script font, centered
+- **Decorative divider:** Ornamental flourish line below heading
+- **Map embed:** Google Maps iframe/embed showing:
+  - Himmi Palace, Temara, Morocco pinned with red marker
+  - "Ouvrir dans Maps" (Open in Maps) link/button in top-left of map
+  - Surrounding area visible (streets, nearby landmarks)
+  - Map styled with standard Google Maps appearance
+  - Rounded corners on the map container
+- **Map size:** ~90% width of screen, aspect ratio roughly 4:3
 
 ---
 
-## 5. Order Page (/order)
+### Section 10: Footer / Closing Message
+**Purpose:** Warm closing with decorative elements
 
-### Page Title: "Get Your Digital Invitation"
-
-### Order Flow:
-1. **Select Design Type:**
-   - Template Design (€65) — with template preview thumbnails
-   - Unique Custom Design (€135)
-
-2. **Select Additional Features** (checkboxes or toggles):
-   - Interactive map
-   - Countdown timer
-   - Music player
-   - Photo gallery
-   - Love story section
-   - Dress code visuals
-   - Hotel & transportation info
-   - Video embed
-   - Custom animations
-   - Custom illustrations
-
-3. **Event Type Selection:**
-   - Wedding
-   - Birthday
-   - Corporate celebration
-   - Other
-
-4. **Contact Information:**
-   - Name
-   - Email
-   - WhatsApp / Phone (preferred contact method)
-
-5. **Payment:**
-   - Secure payment integration
-   - After payment → short questionnaire sent to collect event details
+- **Illustration:** Faded/watermark-style crystal chandelier illustration (same style as hero), centered, semi-transparent
+- **Closing text:** "Au plaisir de vous accueillir" (Looking forward to welcoming you) — elegant script font, centered
+- **Final decorative flourish:** Ornamental divider/flourish at bottom
+- **Background:** Soft pink continues to edge of page
 
 ---
 
-## 6. Template Showcase Pages
+### Persistent Element: Floating Music Player
+**Purpose:** Background music throughout the invitation experience
 
-Each template lives at its own URL (e.g., webgency.tilda.ws/) and serves as both a demo and a delivered product for clients.
-
-### Template Structure (Wedding Invitation):
-
-**Sections in order:**
-1. **Cover/Hero** — Couple names, wedding date, romantic background image or illustration
-2. **Countdown Timer** — Live countdown to the event
-3. **Event Details** — Date, time, venue name and address
-4. **Event Timeline:**
-   - 12:00 — Wedding ceremony
-   - 13:30 — Transfer
-   - 14:00 — Cocktail hour
-   - 15:00 — First dance
-   - 15:30 — Dinner
-   - 17:00 — Party
-   - 21:00 — Closing
-5. **Venue / Interactive Map** — Embedded map with venue location
-6. **Love Story** — Timeline or gallery of the couple's journey
-7. **Photo Gallery** — Engagement photos or couple photos
-8. **Dress Code** — Visual guide showing appropriate attire
-9. **Hotel & Transportation** — Accommodation recommendations, transport info
-10. **Music Player** — Background song that plays on the page
-11. **RSVP Form** — Guest name, attendance confirmation, food/drink preferences, plus-one, message to couple
-12. **Footer** — "Made with love by Webgency Invitations"
+- **Position:** Fixed, bottom-right corner of viewport
+- **Appearance:** Dark circular button (~44-50px diameter)
+- **Icon:** Pause (||) icon when music is playing
+- **Color:** Dark olive/brown (#4A4A3A) with slight transparency
+- **Behavior:**
+  - Music auto-plays when envelope is opened (or on first interaction)
+  - Tap toggles play/pause
+  - Persists across all sections while scrolling
+  - Does not obstruct content
 
 ---
 
-## 7. Legal Pages
-
-### Terms & Conditions (/termsconditions)
-- Company: Webgency Invitations OÜ
-- Registration: Republic of Estonia, code 17475003
-- Address: A. Puškini tn 25-25, Narva, Ida-Viru maakond, 20303, Estonia
-- Age requirement: 18+ or legal majority
-- Intellectual property: All designs remain IP of Webgency Invitations OÜ; payment does not transfer IP rights unless separate written agreement
-- Unlimited revisions included
-- Refund/cancellation policies
-
-### Privacy Policy (/privacy)
-- Data collection and usage
-- GDPR compliance (EU-based company)
-- Cookie policy
-
----
-
-## 8. Design System
-
-### Typography
-- **Headings:** Elegant serif or modern sans-serif (e.g., Playfair Display, Cormorant Garamond, or similar wedding-appropriate font)
-- **Body text:** Clean sans-serif (e.g., Inter, DM Sans, Montserrat)
-- **Accent/Script:** Optional script font for romantic elements (e.g., Great Vibes, Dancing Script)
+## 3. Design System
 
 ### Color Palette
 
-| Role | Color | Usage |
-|------|-------|-------|
-| Primary | Soft white / Ivory (#FFFFF0 or #FAFAFA) | Backgrounds, clean sections |
-| Secondary | Warm blush / Rose gold (#D4A574 or #C9A87C) | Accents, buttons, highlights |
-| Text Primary | Dark charcoal (#2D2D2D or #1A1A1A) | Headlines, body text |
-| Text Secondary | Warm gray (#6B6B6B) | Subtitles, descriptions |
-| Accent | Soft gold or champagne (#C9A96E) | CTA buttons, pricing highlights |
-| Background Alt | Light cream (#F5F0EB) or soft gray (#F8F8F8) | Alternating sections |
+| Token | Hex | Usage |
+|-------|-----|-------|
+| `bg-primary` | `#F8E0DA` to `#F5D5CE` | Main background — soft blush/rose pink |
+| `bg-envelope` | `#F0D5CE` to `#EBC8BF` | Envelope paper texture |
+| `gold-accent` | `#C9A96E` to `#D4A574` | Wax seal, decorative elements, curtain tones |
+| `text-primary` | `#3D2B1F` | Headlines, body text — dark warm brown |
+| `text-secondary` | `#6B4C3B` | Subtitles, labels — medium brown |
+| `button-bg` | `#4A4A3A` | Submit button, music player — dark olive/brown |
+| `button-text` | `#F5F0EB` | Button label text — cream white |
+| `border` | `#3D2B1F` | Form input borders, decorative frames |
+| `white-accent` | `#FFFAF5` | Input backgrounds, highlights |
 
-### Spacing & Layout
-- **Max content width:** 1200px
-- **Section padding:** 80–120px vertical
-- **Grid:** 12-column responsive grid
-- **Card border-radius:** 12–16px
-- **Shadows:** Subtle, warm-toned box shadows
+### Typography
 
-### Animations
-- **Scroll-triggered:** Fade-in-up on section entry
-- **Hover:** Subtle scale (1.02–1.05) on cards and buttons
-- **Carousel:** Auto-sliding testimonials with manual navigation
-- **Page transitions:** Smooth, elegant
+| Role | Font Style | Weight | Size (mobile) |
+|------|-----------|--------|---------------|
+| Section headings | Elegant calligraphic script (e.g., Great Vibes, Playfair Display SC, or Cormorant) | Regular | 28-36px |
+| Couple names | Large calligraphic script | Regular | 48-64px |
+| Arabic calligraphy | Traditional Naskh/Thuluth (e.g., Amiri, Scheherazade, Noto Naskh Arabic) | Regular | 24-32px |
+| Body text | Clean serif (e.g., Cormorant Garamond, EB Garamond) | Regular | 16-18px |
+| Form labels | Clean serif or sans-serif | Regular | 14-16px |
+| Countdown numbers | Bold serif | Bold | 40-48px |
+| Countdown labels | Light serif/sans | Light | 12-14px |
+| Button text | Sans-serif or serif | Medium, uppercase | 14-16px, letter-spacing: 2-3px |
 
-### Responsive Breakpoints
-- Desktop: 1200px+
-- Tablet: 768px–1199px
-- Mobile: < 768px
-- All sections must be fully mobile-optimized (most guests view invitations on phones)
+### Decorative Elements
 
----
+| Element | Description |
+|---------|-------------|
+| Ornamental flourish dividers | Thin horizontal line with a small diamond/floral motif in the center, matching `text-primary` color |
+| Islamic geometric lattice | Gold arabesque corner ornaments in hero section |
+| Moroccan arch frame | Ogee/pointed arch outline for section transitions and formal invitation frame |
+| Wax seal | Realistic gold circular seal with embossed Arabic calligraphy |
+| Crystal chandelier | Detailed illustration used in hero and footer (watermark) |
+| Draped curtains | Illustrated gold/champagne fabric with tassels and swags |
+| Floral/butterfly motifs | Small ornamental accents near dividers |
 
-## 9. Interactive Features Catalog
+### Textures
 
-These are the features offered to clients for their invitation pages:
-
-| Feature | Description | Implementation |
-|---------|-------------|----------------|
-| Countdown Timer | Live countdown to event date/time | JavaScript timer, updating days/hours/minutes/seconds |
-| Smart RSVP | Form collecting attendance, food preferences, plus-ones, messages | Form → Google Sheets API integration |
-| Interactive Map | Venue location with directions | Google Maps or Mapbox embed |
-| Music Player | Background audio with play/pause control | HTML5 audio player, custom styled |
-| Photo Gallery | Swipeable/scrollable couple photos | Lightbox gallery or carousel |
-| Love Story Timeline | Chronological milestones of the couple | Vertical timeline component |
-| Video Embed | Proposal or couple highlight video | YouTube/Vimeo embed or self-hosted |
-| Dress Code | Visual cards showing appropriate attire | Image cards with labels |
-| Event Timeline | Schedule of wedding day events | Vertical timeline with times and descriptions |
-| Hotel & Transport | Accommodation and travel details | Cards with links and map pins |
-| Custom Animations | Floating elements, parallax, entrance animations | CSS animations + JS scroll triggers |
-| Custom Illustrations | Hand-drawn couple portraits or decorative elements | SVG or high-res PNG illustrations |
-| QR Code | Shareable QR code for the invitation URL | Generated QR code image |
-| Multi-language | Invitation available in multiple languages | Language switcher component |
+| Texture | Application |
+|---------|-------------|
+| Paper/parchment | Subtle paper grain texture on all backgrounds — adds tactile warmth |
+| Envelope paper | Slightly more pronounced paper texture with visible fiber/grain |
+| Watercolor | Venue illustration rendered in soft watercolor style |
+| Sparkle/glitter | Subtle shimmer on curtain fabric |
 
 ---
 
-## 10. Content & Copywriting
+## 4. Animations & Interactions
 
-### Key Messaging Themes
-1. **Personalization:** "Every invitation is made personally for each couple"
-2. **Simplicity:** "No app, no download, no account — just a link"
-3. **Value:** "Send to 10 or 10,000 guests. Same price."
-4. **Support:** "From the first message to the morning of your wedding, your personal designer is available"
-5. **Speed:** "Standard delivery: 4–7 days. Express: under 24–48 hours"
-6. **Flexibility:** "Unlimited revisions included"
-7. **Universality:** "Any language, any event, anywhere in the world"
+### Envelope Opening Sequence
+1. **Initial state:** Sealed envelope with wax seal, centered on screen
+2. **On tap:** Wax seal lifts/floats upward and fades
+3. **Envelope flap:** Top triangle unfolds upward (CSS transform: rotateX)
+4. **Content reveal:** Main invitation content slides up from behind envelope
+5. **Music starts:** Background audio begins playing after user interaction
+6. **Transition:** Envelope elements fade out, hero section fades in
 
-### Tone Guidelines
-- Warm and inviting, never salesy
-- Use "we" and "you" — personal and conversational
-- Emphasize emotion and experience over technical features
-- Short paragraphs, scannable content
-- End sections with clear CTAs
+### Scroll Animations
+- **Fade-in-up:** Each section fades in and slides up slightly as it enters viewport
+- **Parallax (subtle):** Background illustrations move at slower scroll speed than text
+- **Countdown:** Numbers update in real-time (JavaScript setInterval, 1-second updates)
+- **Decorative elements:** Flourishes may have subtle scale-in animation on scroll entry
 
----
+### Music Player
+- Toggle play/pause on tap
+- Visual feedback: icon switches between play (triangle) and pause (||)
+- Smooth fade-in of audio on first play
 
-## 11. Technical Requirements
-
-### Platform Options
-- **Recommended:** Tilda Publishing (original platform), Webflow, Framer, or custom HTML/CSS/JS
-- **CMS needed for:** Blog (optional), template gallery
-- **Forms:** Tilda forms, Typeform, or custom form → Google Sheets integration
-- **Payment:** Stripe, PayPal, or Tilda's built-in payment
-- **Analytics:** Google Analytics, Meta Pixel
-- **Performance:** Fast loading (< 3s), optimized images, lazy loading
-
-### Hosting
-- Tilda hosting (if using Tilda) or custom domain hosting
-- SSL certificate required
-- CDN for global performance (guests access from worldwide)
-
-### Domain
-- Primary: webgencyinvitations.com
-- Template demos: webgency.tilda.ws (or subdomain of main domain)
+### Form Interactions
+- Input fields: Border color darkens on focus
+- Radio buttons: Fill animation on selection
+- Submit button: Subtle scale/shadow change on tap
+- Success state: Confirmation message after submission
 
 ---
 
-## 12. SEO & Social
+## 5. Technical Implementation
 
-### Meta Tags
-- **Title:** "Webgency Invitations — Premium Digital Wedding Invitations"
-- **Description:** "Beautiful, personalized digital wedding invitations. Interactive maps, RSVP, countdown, music & more. Starting at €65 for unlimited guests."
-- **Keywords:** digital wedding invitations, online wedding invitations, website invitations, digital invites, wedding RSVP, interactive wedding invitation
+### Platform & Stack
+- **Original:** Tilda Publishing (block-based website builder)
+- **Rebuild options:** HTML/CSS/JS, Next.js, Astro, or any static site framework
+- **Mobile-first:** Design primarily for 375-430px width (iPhone viewport)
+- **Responsive:** Should also work on tablets and desktop (content centered, max-width ~500px)
 
-### Open Graph / Social Sharing
-- OG image: Elegant mockup of invitation on phone
-- OG title: "Premium Digital Invitations | Webgency"
-- OG description: "Personalized website invitations for weddings & celebrations. One link, unlimited guests."
+### Key Components
 
-### Content Strategy (Social)
-- TikTok/Instagram Reels: Template walkthroughs, before/after customizations
-- Hashtags: #weddinginvitations #digitalinvitation #luxuryinvitations #websiteinvitations #modernwedding #digitalinvite
-- Posting style: Screen recordings scrolling through invitation pages
+```
+project/
+├── index.html
+├── css/
+│   ├── styles.css          # Main styles
+│   ├── animations.css      # Envelope & scroll animations
+│   └── arabic.css          # RTL text & Arabic typography
+├── js/
+│   ├── envelope.js         # Envelope open interaction
+│   ├── countdown.js        # Live countdown timer
+│   ├── music-player.js     # Audio play/pause control
+│   ├── scroll-reveal.js    # Intersection Observer animations
+│   └── form-handler.js     # RSVP form -> Google Sheets
+├── assets/
+│   ├── images/
+│   │   ├── envelope-bg.png        # Paper texture
+│   │   ├── wax-seal.png           # Gold seal with calligraphy
+│   │   ├── curtains-chandelier.png # Hero background illustration
+│   │   ├── islamic-lattice.png    # Corner ornaments
+│   │   ├── moroccan-arch.svg      # Arch frame
+│   │   ├── venue-illustration.png # Himmi Palace watercolor
+│   │   ├── chandelier-watermark.png # Footer chandelier
+│   │   └── flourish-divider.svg   # Ornamental divider
+│   ├── fonts/
+│   │   ├── script-heading.woff2   # Calligraphic script font
+│   │   ├── arabic-calligraphy.woff2
+│   │   └── serif-body.woff2
+│   └── audio/
+│       └── background-music.mp3   # Wedding background song
+└── api/
+    └── rsvp.js             # Form submission handler
+```
+
+### RSVP Form Backend
+- Submit to Google Sheets via Google Apps Script webhook
+- Or use Tilda's built-in form handling
+- Fields: `nom`, `nombre_personnes`, `presence` (oui/non)
+- Response: Show success message in-page
+
+### Google Maps Integration
+- Embed via `<iframe>` with Google Maps Embed API
+- Center on venue coordinates (Himmi Palace, Temara, Morocco)
+- Include "Open in Maps" link for native app navigation
+
+### Countdown Timer Logic
+```
+Target date: May 30, 2026, 16:00 (local time)
+Update every 1 second
+Display: Days : Hours : Minutes : Seconds
+When reached: Show celebration message
+```
+
+### Music Player
+- HTML5 `<audio>` element with custom UI
+- Auto-play after first user interaction (envelope tap) to comply with browser autoplay policies
+- Persistent fixed-position button
+
+### Performance
+- Optimize all illustration images (WebP format, compressed)
+- Lazy-load venue illustration and map
+- Preload envelope assets and hero background
+- Total page weight target: under 3MB
+- Font subsetting for Arabic (only needed glyphs)
+
+### SEO & Sharing
+- **Title:** "Siham & Nicholas — 30 Mai 2026" (or couple's names)
+- **OG Image:** Hero section screenshot showing couple names + date
+- **OG Description:** "Vous etes cordialement invites au mariage de Siham & Nicholas"
+- **Favicon:** Small wedding-related icon or couple's initials
 
 ---
 
-## Appendix: Quick-Start Prompt for AI Site Builder
+## 6. Full Rebuild Prompt
 
-If you want to generate this site using an AI tool or website builder, use this prompt:
-
-> **Build a premium digital wedding invitation service website. The brand is "Webgency Invitations" — elegant, modern, warm. The site needs: (1) Hero section with headline "Premium Digital Invitations" and CTA to order, (2) Explainer section about what digital invitations are, (3) Feature grid showing countdown timer, RSVP, interactive map, music player, photo gallery, love story, dress code, video embed, (4) Template showcase with 5 phone mockup previews, (5) 3-step "How It Works" process (Choose & Pay → Share Details → Get Invitation), (6) Comparison section: digital vs paper invitations, (7) Testimonials carousel, (8) Pricing section with two tiers: Template Design €65 and Custom Design €135, (9) FAQ accordion with 8-9 questions, (10) Final CTA section, (11) Footer with links and social. Color palette: ivory/white backgrounds, warm gold/champagne accents, dark charcoal text. Typography: elegant serif headings + clean sans-serif body. Mobile-first responsive design. Smooth scroll animations.**
+Use this prompt to recreate the site from scratch with an AI tool or manually:
 
 ---
 
-*Document generated from analysis of webgency.tilda.ws and webgencyinvitations.com*
-*Last updated: July 2026*
+> **Build an interactive digital wedding invitation website as a single-page, mobile-first design with the following sections in order:**
+>
+> **1. ENVELOPE COVER (Landing Screen):**
+> Full-screen soft blush pink paper-textured background. A realistic paper envelope centered on screen with fold lines visible. A large circular gold wax seal in the center with Arabic "Bismillah" calligraphy embossed on it. Below the seal: "Appuyez pour ouvrir" (Tap to open) in elegant script. Small ornamental flourish below the text. On tap, the envelope opens with an animation — the flap lifts, the seal floats away, and the content reveals beneath. Background music starts playing.
+>
+> **2. HERO / TITLE CARD:**
+> Revealed after envelope opens. Background is a rich illustrated Moroccan palace scene: gold/champagne draped curtains with tassels framing the sides, a crystal chandelier hanging from center top, palm trees and a Moroccan palace/riad at the bottom. Gold Islamic geometric lattice ornaments in top corners. Center: couple names "Siham & Nicholas" in large elegant calligraphic script (dark brown). Below: "30 Mai 2026" and "a partir de 16h" in serif font.
+>
+> **3. MOROCCAN ARCH TRANSITION:**
+> A thin-lined Islamic ogee/pointed arch shape serving as a visual transition. Drawn in warm brown on the pink background.
+>
+> **4. FORMAL ARABIC INVITATION:**
+> Framed in a decorative rectangle with a Moroccan arch top. "Bismillah ar-Rahman ar-Rahim" calligraphy at top. Formal Arabic wedding invitation text (RTL). Date in Arabic. Venue: "Himmi Palace" in Latin script at bottom. Ornamental flourishes throughout.
+>
+> **5. COUNTDOWN TIMER:**
+> Heading: "La Celebration Commence" in script. Live countdown to May 30, 2026 at 16:00. Four large numbers: Days : Hours : Minutes : Seconds. Labels below each unit. Dark brown on pink background.
+>
+> **6. VENUE / LOCATION:**
+> Heading: "Lieu" in script. Map pin icon. "Himmi Palace" name + "Temara, Maroc" address. Large watercolor-style illustration of the palace with palm trees and garden pathway.
+>
+> **7. RSVP FORM:**
+> Heading: "Confirmez Votre Presence" in script. Form with: Name (text input), Number of guests (number input), "Serez-vous present?" with two radio buttons (Yes/No in French). Dark olive/brown "SOUMETTRE" submit button. Data saves to Google Sheets.
+>
+> **8. GOOGLE MAPS:**
+> Heading: "Itineraire Google Maps" in script. Embedded Google Map centered on Himmi Palace, Temara, Morocco with red pin and "Ouvrir dans Maps" link.
+>
+> **9. CLOSING:**
+> Faded chandelier watermark illustration. "Au plaisir de vous accueillir" in script. Final ornamental flourish.
+>
+> **PERSISTENT ELEMENT:** Floating dark circular music play/pause button, fixed bottom-right.
+>
+> **DESIGN SYSTEM:** Soft blush pink backgrounds (#F8E0DA), gold accents (#C9A96E), dark warm brown text (#3D2B1F), dark olive buttons (#4A4A3A). Paper/parchment textures throughout. Elegant calligraphic script for headings. Arabic Naskh/Thuluth for Islamic text. Clean serif for body text. Ornamental flourish dividers between every section. Mobile-first (375-430px primary), centered content, max-width 500px on desktop.
+>
+> **ANIMATIONS:** Envelope opening sequence (seal lift, flap unfold, content slide-up), scroll-triggered fade-in-up for each section, real-time countdown, parallax on illustrations.
+
+---
+
+## Appendix: Content Customization Guide
+
+To adapt this template for a different couple/wedding:
+
+| Field | Current Value | Replace With |
+|-------|---------------|--------------|
+| Couple names | Siham & Nicholas | Your names |
+| Date | 30 Mai 2026 | Your date |
+| Time | a partir de 16h | Your time |
+| Venue | Himmi Palace | Your venue |
+| Location | Temara, Maroc | Your city/country |
+| Arabic invitation text | Custom formal text | Your family's formal invitation |
+| Background music | (selected song) | Your chosen song |
+| Venue illustration | Himmi Palace watercolor | Custom illustration of your venue |
+| Google Maps coordinates | Himmi Palace, Temara | Your venue coordinates |
+| RSVP fields | Name, count, attendance | Add dietary preferences, message, etc. |
+| Language | French + Arabic | Any language combination |
+| Theme | Moroccan/Islamic luxury | Any cultural/aesthetic theme |
+| Color palette | Blush pink + gold | Match your wedding colors |
+
+---
+
+*Document generated from frame-by-frame analysis of webgency.tilda.ws screen recording*
+*Covers all 10 sections + floating music player + all design details*
